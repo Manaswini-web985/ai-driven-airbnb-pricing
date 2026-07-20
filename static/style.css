@@ -1,0 +1,40 @@
+body {
+    font-family: Arial;
+    background: #f7f7f7;
+}
+
+.topnav {
+    background-color: #FF5A5F;
+    padding: 10px;
+}
+
+.topnav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.container {
+    padding: 20px;
+}
+
+.image-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.hover-img {
+    width: 350px;        /* fixed width */
+    height: 250px;       /* fixed height */
+    object-fit: cover;   /* IMPORTANT: keeps image nicely cropped */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.5s ease;
+}
+
+.hover-img:hover {
+    transform: translateX(15px);
+}

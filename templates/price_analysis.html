@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div style="max-width:1000px; margin:auto; padding:30px;">
+<h1 style="text-align:center; font-size:36px; margin-bottom:20px; color:black"> Airbnb Analysis & Prediction</h1>
+
+<hr>
+
+<!-- 🔍 DATA ANALYSIS SECTION -->
+<h2>📈 Dataset Insights</h2>
+
+<p><b>Average Price:</b> ₹ {{ avg_price }}</p>
+<p><b>Top Features:</b> {{ top_features }}</p>
+
+<img src="{{ correlation_img }}" width="500"><br><br>
+<img src="{{ piechart_img }}" width="500">
+
+<hr>
+
+<!-- 🧠 PREDICTION FORM -->
+<h2> Predict Listing Price</h2>
+
+<form action="/predict" method="post">
+
+    <input type="number" name="bathrooms" placeholder="Bathrooms" required><br><br>
+    <input type="number" name="beds" placeholder="Beds" required><br><br>
+    <input type="number" name="bedrooms" placeholder="Bedrooms" required><br><br>
+    <input type="number" name="guests" placeholder="Guests" required><br><br>
+    <input type="number" name="amenity_count" placeholder="Amenity Count" required><br><br>
+    <input type="number" step="0.1" name="rating" placeholder="Rating" required><br><br>
+
+    <textarea name="review" placeholder="Enter customer review"></textarea><br><br>
+
+    <button type="submit"> Analyze Listing</button>
+</form>
+</div>
+{% endblock %}

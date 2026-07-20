@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div style="max-width:1000px; margin:auto; padding:30px;">
+<h1 style="text-align: center;color: #000;font-size: 36px;margin-bottom:20px;"> Project Explanation</h1>
+
+<p style="text-align: center;">
+This project is an AI-driven system designed to improve Airbnb listing analysis by combining Machine Learning, Natural Language Processing (NLP), and rule-based logic.
+</p>
+
+<hr>
+
+<h2>💰 1. Smart Pricing System</h2>
+<p>
+A Machine Learning model (Random Forest Regressor) is trained on Airbnb data to predict the optimal price of a listing. 
+It considers features such as number of bedrooms, bathrooms, guests, amenities, and ratings to generate accurate price predictions.
+</p>
+
+<hr>
+
+<h2>🧠 2. Review Intelligence</h2>
+<p>
+Customer reviews are analyzed using Natural Language Processing (NLP) with the VADER sentiment analysis model. 
+The system classifies reviews into positive, negative, or neutral and provides meaningful insights about customer satisfaction.
+</p>
+
+<hr>
+
+<h2>🚨 3. Fraud Detection System</h2>
+<p>
+A rule-based fraud detection mechanism identifies suspicious listings based on anomalies such as:
+</p>
+
+<ul>
+    <li>⚠️ High price with low ratings</li>
+    <li>⚠️ Negative reviews but expensive listings</li>
+    <li>⚠️ Low amenities with high pricing</li>
+</ul>
+
+<p>
+This helps users avoid misleading or potentially fraudulent listings.
+</p>
+
+<hr>
+
+<h2>📊 4. Data Analysis Dashboard</h2>
+<p>
+The system also includes a data analysis module that visualizes how different features affect Airbnb prices. 
+Correlation graphs and charts help in understanding the most important factors influencing pricing.
+</p>
+
+<hr>
+
+<h2>⚙️ Technologies Used</h2>
+<ul>
+    <li>Python</li>
+    <li>Flask (Web Framework)</li>
+    <li>Machine Learning (Scikit-learn)</li>
+    <li>NLP (NLTK - VADER)</li>
+    <li>Pandas & Matplotlib (Data Analysis & Visualization)</li>
+</ul>
+</div>
+{% endblock %}

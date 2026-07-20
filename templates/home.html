@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div style="max-width:1000px; margin:auto; padding:30px;">
+
+    <h1 style="text-align:center; font-size:36px; margin-bottom:20px; color:black">
+         AI-Driven Smart Pricing, Review Intelligence & Fraud Detection System for Airbnb Listings
+    </h1>
+    
+    <div style="text-align:center; margin:20px 0;">
+    <img src="{{ url_for('static', filename='airbnb2.jpeg') }}"
+         alt="Airbnb Smart System"
+         style="width:80%; max-width:500px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+    </div>
+    <div class="img-container">
+         <img src="{{ url_for('static', filename='airbnb2.jpg') }}" class="hover-img">
+    </div>
+    <p style="font-size:18px; line-height:1.7; text-align:justify;">
+        This project is an intelligent system designed to help Airbnb hosts and users make better decisions. 
+        It uses Machine Learning to predict optimal listing prices based on property features, 
+        Natural Language Processing (NLP) to analyze customer reviews and extract sentiment insights, 
+        and a rule-based fraud detection mechanism to identify suspicious listings.
+    </p>
+
+    <br>
+
+    <p style="font-size:18px; line-height:1.7; text-align:justify;">
+        The <b>AI-Driven Smart Pricing, Review Intelligence & Fraud Detection System for Airbnb Listings</b> 
+        is an intelligent web-based application designed to enhance decision-making for both hosts and users. 
+        It uses machine learning algorithms to predict optimal listing prices based on key property features 
+        such as location attributes, number of rooms, amenities, and ratings. The system also incorporates 
+        natural language processing (NLP) techniques to analyze customer reviews, extracting sentiment and 
+        meaningful insights about user satisfaction.
+    </p>
+
+    <br>
+
+    <p style="font-size:18px; line-height:1.7; text-align:justify;">
+        In addition, it includes a fraud detection module that identifies suspicious or misleading listings 
+        by analyzing inconsistencies between price, ratings, amenities, and review sentiment. By combining 
+        predictive analytics, text intelligence, and anomaly detection, the system provides a comprehensive 
+        and reliable platform for smarter Airbnb listing evaluation.
+    </p>
+
+</div>
+<!--<div class="image-row">
+    <img src="{{ url_for('static', filename='airbnb-1.jpg') }}"
+         class="hover-img">
+
+</div>
+-->
+{% endblock %}
