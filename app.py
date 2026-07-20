@@ -10,7 +10,10 @@ app = Flask(__name__)
 # Load model
 model = joblib.load("price_model.pkl")
 
-nltk.download('vader_lexicon')
+try:
+    nltk.data.find('sentiment/vader_lexicon.zip')
+except LookupError:
+    nltk.download('vader_lexicon')
 sid = SentimentIntensityAnalyzer()
 
 # Pages
